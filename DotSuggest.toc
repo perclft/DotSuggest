@@ -1,0 +1,8 @@
+## Interface: 11501
+## Title: DotSuggest
+## Notes: Suggests Warlock DOT spells based on active DOTs
+## Author: perclft
+## Version: 1.0
+## SavedVariables: DotSuggestDB
+
+main.lua 
